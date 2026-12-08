@@ -6,6 +6,9 @@
 [![Proofs](https://github.com/chethandvg/rhythm-units/actions/workflows/proofs.yml/badge.svg)](https://github.com/chethandvg/rhythm-units/actions/workflows/proofs.yml)
 [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24035754.svg)](https://doi.org/10.5281/zenodo.24035754)
+[![crates.io](https://img.shields.io/crates/v/rhythm-units)](https://crates.io/crates/rhythm-units)
+[![PyPI](https://img.shields.io/pypi/v/rhythm-units)](https://pypi.org/project/rhythm-units/)
+[![npm](https://img.shields.io/npm/v/@chethandvg/rhythm-units)](https://www.npmjs.com/package/@chethandvg/rhythm-units)
 
 Part of **[Frequencies of Life](https://chethandvg.github.io/frequencies-of-life/)**, open code for the rhythms of life in which every claim says how it is known: proved, verified, tested, referenced or assumed.
 
@@ -36,16 +39,20 @@ Levels: **P** machine-checked proof (Lean 4) · **V** verified numerics · **T**
 
 ```toml
 [dependencies]
-rhythm-units = { git = "https://github.com/chethandvg/rhythm-units", tag = "v0.1.0" }
+rhythm-units = "0.1.1"
 ```
 
-**Python** (builds the Rust core with maturin)
+**Python** (wheels for the usual Linux, macOS and Windows platforms, listed in [bindings/python](bindings/python))
 
 ```bash
-pip install "git+https://github.com/chethandvg/rhythm-units@v0.1.0#subdirectory=bindings/python"
+pip install rhythm-units
 ```
 
-**JavaScript / WebAssembly**: see [bindings/wasm](bindings/wasm).
+**JavaScript / WebAssembly** (for Node and browsers; more in [bindings/wasm](bindings/wasm))
+
+```bash
+npm install @chethandvg/rhythm-units
+```
 
 ## How it is verified
 
